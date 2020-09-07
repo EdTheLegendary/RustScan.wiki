@@ -23,16 +23,25 @@ Open 127.0.0.1:631
 RustScan can scan individual ports, like so:
 
 ```console
-➜ rustscan 127.0.0.1 -p 53 -q
+➜ rustscan 127.0.0.1 -p 53
 53
 ```
 
 # Multiple selected port scanning
 You can input a comma separated list of ports to scan:
 
-```
-➜ rustscan 127.0.0.1 -p 53,80,121,65535 -q
+```console
+➜ rustscan 127.0.0.1 -p 53,80,121,65535
 53
+```
+
+# Ranges of ports
+To scan a range of ports:
+
+To run:
+```console
+➜ rustscan 127.0.0.1 --range 1-1000    
+53,631
 ```
 
 # Adjusting the Nmap arguments
@@ -40,11 +49,19 @@ RustScan, at the moment, runs Nmap by default.
 
 You can adjust the arguments like so:
 
-```
+```console
 rustscan 127.0.0.1 -- -A -sC
 ```
 
 To run:
-```
+```console
 nmap -Pn -vvv -p $PORTS -A -sC 127.0.0.1
+```
+
+# Random Port Ordering
+If you want to scan ports in a random order (which will help with not setting off firewalls) run RustScan like this:
+
+```console
+➜ rustscan 127.0.0.1 --range 1-1000 --scan-order "Random"
+53,631
 ```
