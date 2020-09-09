@@ -19,6 +19,13 @@ Open 127.0.0.1:53
 Open 127.0.0.1:631
 ```
 
+# CIDR support
+RustScan supports CIDR:
+
+```console
+➜ rustscan 192.168.0.0/30
+```
+
 # Individual Port Scanning
 RustScan can scan individual ports, like so:
 
