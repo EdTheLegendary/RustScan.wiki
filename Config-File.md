@@ -4,5 +4,8 @@ Locations are:
 
 ```
 ~/.rustscan.toml
-$CONFIG_DIR/.config/rustscan/config.toml
 ```
+
+The format is 
+
+https://github.com/RustScan/RustScan/blob/master/config.toml
