@@ -1,8 +1,13 @@
 Welcome to the RustScan wiki!
 
 # 📼 Using RustScan
+* [🎲 Installing RustScan](https://github.com/RustScan/RustScan/wiki/Installation-Guide)
 * [🚜 Basic RustScan Usage](https://github.com/RustScan/RustScan/wiki/Usage)
+* [💡 Things you may want to do with RustScan but don't understand how](https://github.com/RustScan/RustScan/wiki/Things-you-may-want-to-do-with-RustScan-but-don't-understand-how)
 * [🎯 Increasing Speed / Accuracy](https://github.com/RustScan/RustScan/wiki/Increasing-Speed-&-Accuracy)
+* [🍜 Config File](https://github.com/RustScan/RustScan/wiki/Config-File)
+* [⛈ Nmap custom commands](https://github.com/RustScan/RustScan/wiki/Nmap-Custom-Flags)
+
 # ⚠️ Troubleshooting
 * [☄ Common problems and their solutions](https://github.com/RustScan/RustScan/wiki/Common-Problems-and-their-Solutions)
 
