@@ -12,4 +12,5 @@ Welcome to the RustScan wiki!
 * [☄ Common problems and their solutions](https://github.com/RustScan/RustScan/wiki/Common-Problems-and-their-Solutions)
 
 # ⚒ Contributing
-* [🕹 Contributing Guidelines](https://github.com/RustScan/RustScan/wiki/Contributing-Guidelines)
+* [📼 Contributing](https://github.com/RustScan/RustScan/wiki/Contributing)
+* [🕹 Contributing Tips](https://github.com/RustScan/RustScan/wiki/Contributing-Tips)
