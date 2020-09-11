@@ -42,3 +42,82 @@ rustscan/rustscan:latest
 ```
 
 We strongly recommend using the `alpine` tag, as this is the latest major - stable - release of RustScan. This READMDE uses the `alpine` image by default, however, note that the`latest` image is considered experimental.
+
+#### To get started:
+
+Simply run this command against the IP you want to target:
+
+```bash
+docker run -it --rm --name rustscan rustscan/rustscan:alpine <rustscan arguments here> <ip address to scan>
+```
+
+Note: this will scan the Docker's localhost, not your own.
+
+Once done, you will no longer need to re-download the image (except when RustScan updates) and can use RustScan like a normal application.
+
+You will have to run this command every time, so we suggest aliasing it to something memorable.
+
+```bash
+alias rustscan='docker run -it --rm --name rustscan rustscan/rustscan:alpine'
+```
+
+Then we can:
+
+```bash
+rustscan 127.0.0.1 -t 500 -b 1500 -- -A
+```
+
+#### To build your own image:
+
+Download the repo:
+
+```bash
+git clone https://github.com/RustScan/RustScan.git
+```
+
+Ensure you navigate to the download location of the repo:
+
+```bash
+cd /path/to/download/RustScan
+```
+
+Build away!
+
+```bash
+docker build -t <yourimagename> .
+```
+
+## 🍺 HomeBrew
+
+**Note for Mac users** Mac OS has a very, very small ulimit size. This will negatively impact RustScan by a significant amount. Please use the Docker container, or tell RustScan to up the ulimit size on every run.
+
+Tap the brew:
+
+```bash
+brew tap brandonskerritt/rustscan
+```
+
+Install it:
+
+```bash
+brew install rustscan
+```
+
+## 🔧 Building it yourself
+
+1. Git clone the repo.
+2. Install Rust. You can do this with `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` which I took from the Rust website https://www.rust-lang.org/tools/install
+3. cd into the Git repo, and run `cargo build --release`
+4. The binary is located at `target/release/rustscan`
+5. Symlink to the binary or something. Whatever you want!
+
+## 🦊 Community Distributions
+
+Here are all of RustScan's community distributions.
+
+If you maintain a community distribution and want it listed here, leave an issue / pull request / Discord message or however you want to let us know.
+
+- [OpenSuse](https://software.opensuse.org/package/rustscan?search_term=rustscan)
+- [Fedora/CentOS](https://copr.fedorainfracloud.org/coprs/atim/rustscan/)
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/rustscan.svg)](https://repology.org/project/rustscan/versions)
