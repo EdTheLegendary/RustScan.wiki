@@ -1,14 +1,17 @@
-The Config File is the place where we store the configuration of RustScan.
+This binary accepts a configuration file that is read from the home directory of the user and has the goal of making certain arguments default for each scan.
 
-Locations are:
+**⚠️ Any arguments passed directly to the binary will override the default provided in this config file. ⚠️**
+
+
+## Location
 
 ```
 ~/.rustscan.toml
 ```
 
-## Configuration file
+## Options
 
-This binary accepts a configuration file that is read from the home directory of the user. It follows the TOML format
+It follows the TOML format
 and accepts the following fields:
 
 - `addresses`
