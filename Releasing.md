@@ -7,9 +7,14 @@ We use semantic versioning for our releases. This means major implies a major br
 # When we release
 We aim to release regularly. 
 * Major releases
+
 Only when we have a major breaking change.
+
 * Minor
+
 Whenever a new feature is added. It is okay for us to release twice in one day, so long as the features are significant enough.
+
 * Bug Fixes
+
 We normally include these in minor releases.
 
