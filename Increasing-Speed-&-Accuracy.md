@@ -26,7 +26,7 @@ The only way for it to look like we have false positives was if someone was to u
 # False Negatives
 At higher batch sizes and lower timeout settings, your operating system begins to freak out. 
 
-This is possible with any fast scanner, or any program at all which uses I/O. This is not a RustScan specific bug.
+This is possible with any fast scanner, or any program at all which uses I/O. This is not a RustScan specific problem.
 
 If you experience False Negatives, please read the small paragraph on increasing speed / accuracy to try and fix them. 
 
