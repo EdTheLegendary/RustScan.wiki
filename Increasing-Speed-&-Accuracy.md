@@ -19,7 +19,7 @@ RustScan uses a full TCP 3-way handshake connection via the built-in Rust socket
 
 This module has been proven to be correct.
 
-Google, Apple, and other large companies all the time use Rust's networking features. If Rust, the language, had a bad networking implementation that caused false positives it would be caught very quickly.
+Google, Apple, and other large companies use Rust's networking features all the time. If Rust, the language, had a bad networking implementation that caused false positives it would be caught very quickly and fixed within minutes.
 
 The only way for it to look like we have false positives was if someone was to use another scanner which did not guarantee against false positives, and took that scanners word over RustScans.
 
