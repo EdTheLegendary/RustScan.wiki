@@ -8,3 +8,12 @@ All of these macros work seamlessly with quiet mode too. Simply pass in quiet mo
 ```
 detail!("this is a detail", opts.quiet)
 ```
+# Git Tips
+We try to make as few commits as possible per pull request. [See this StackOverflow post for how to squash multiple commits into one commit](https://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git).
+
+Use a descriptive title for your PR. Your PR's title will be the wording used in the release notes. This means that everyone will see how you titled your PR!
+
+# Code Reviews
+Every piece of code must be reviewed by another member of the core team. 
+
+The core team are allowed to override this, but only for documentation changes or the likes. 
