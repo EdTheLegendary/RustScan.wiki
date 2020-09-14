@@ -22,3 +22,8 @@ A better feature would be DNS, but our minimal viable product works.
 This way, we can add many features users want, measure what they want specifically from that feature (from further GitHub issues) and improve upon it. 
 
 We release the feature and add it into RustScan's main codebase. And now we have added a feature a user wanted while not spending forever working on fool-proofing it.
+
+# Lean
+In older software engineering, we would release once every couple months and solve a large amount of problems that way.
+
+RustScan is more more agile. We want to release as often as possible with new features.
