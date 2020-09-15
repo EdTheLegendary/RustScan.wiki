@@ -17,3 +17,8 @@ Use a descriptive title for your PR. Your PR's title will be the wording used in
 Every piece of code must be reviewed by another member of the core team. 
 
 The core team are allowed to override this, but only for documentation changes or the likes. 
+
+## What we look for in code reviews
+* Are all variables snake_case?
+* Is there no commented out code?
+* Do the variable names make logical sense? I.E. `x` or `y` are inappropriate variable names unless it is tradition such as a `for i in vector` loop.
