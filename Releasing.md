@@ -18,3 +18,35 @@ Whenever a new feature is added. It is okay for us to release twice in one day, 
 
 We normally include these in minor releases.
 
+# Releasing Debian Files
+
+Run `./run.sh` in `rustscan-debbuilder` folder. It will produce 3 debs in a sub-folder.
+
+# Releasing Arch
+Git clone the arch repo
+
+```
+git clone ssh://aur@aur.archlinux.org/rustscan.git
+```
+
+Bump the version number & replace the checksum with the `.tar.gz` checksum.
+
+Generated a .srcinfo
+
+```
+makepkg --printsrcinfo > .SRCINFO
+```
+
+git add, git commit, git push.
+
+# Releasing on HomeBrew
+No idea, yet.
+
+# Docker
+It's automated, don't worry about it.
+
+# Cargo
+
+```
+Cargo Publish
+```
