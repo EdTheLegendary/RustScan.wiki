@@ -26,6 +26,20 @@ RustScan supports CIDR:
 ➜ rustscan 192.168.0.0/30
 ```
 
+# Hosts file as input
+The file is a new line separated list of IPs / Hosts to scan:
+
+```
+192.168.0.1
+192.168.0.2
+```
+
+The argument is:
+
+```
+rustscan '/tmp/hosts.txt'
+```
+
 # Individual Port Scanning
 RustScan can scan individual ports, like so:
 
