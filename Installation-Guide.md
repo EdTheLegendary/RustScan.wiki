@@ -94,12 +94,6 @@ docker build -t <yourimagename> .
 Tap the brew:
 
 ```bash
-brew tap brandonskerritt/rustscan
-```
-
-Install it:
-
-```bash
 brew install rustscan
 ```
 
