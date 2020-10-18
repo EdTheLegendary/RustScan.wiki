@@ -10,6 +10,73 @@ If you face any issues at all, please leave a GitHub issue. I have only tested t
 
 Note: sometimes Rust doesn't add Cargo to the path. Please see [this issue](https://github.com/rust-lang/rustup/issues/2436) for how to fix that.
 
+## Docker 🐋
+
+Docker is the recommended way of installing RustScan. This is because:
+
+- It has a high open file descriptor limit, which is one of the [main problems](https://github.com/RustScan/RustScan/issues/40) with RustScan. Now you don't have to fiddle around trying to understand your OS.
+- It works on all systems, regardless of OS. Even Windows, which we don't officially support.
+- The Docker image uses the latest build from Cargo, our main source-of-truth package. This means that you will always be using the latest version.
+- No need to install Rust, Cargo, or Nmap.
+
+To install Docker, [follow their guide](https://docs.docker.com/engine/install/).
+
+**Once Docker is installed, you can either build your own image using the `Dockerfile` (alpine) provided in the repo, or alternatively, use the published Docker image like below (most convenient)**
+
+Please see our [DockerHub](https://hub.docker.com/repository/docker/rustscan/rustscan) for further our published versions. However, we recommend using our latest **major** release [1.10.0](https://github.com/RustScan/RustScan/releases/tag/1.10.0)
+
+```
+Stable and supported: rustscan/rustscan:1.10.0
+
+Bleeding edge (run at your own risk!): rustscan/rustscan:latest
+```
+
+We strongly recommend using the `1.10.0` tag, as this is the latest major - stable - release of RustScan. This README uses the `1.10.0` image by default, however, note that the `latest` image is considered experimental. You can use all releases of Docker by visiting the [DockerHub Tags](https://hub.docker.com/r/rustscan/rustscan/tags) and replacing the command with the tag you desire. i.e. `docker pull rustscan/rustscan:1.10.0` can be `docker pull rustscan/rustscan:1.6.0`
+
+#### To get started:
+
+Simply run this command against the IP you want to target:
+
+```bash
+docker run -it --rm --name rustscan rustscan/rustscan:1.10.0 <rustscan arguments here> <ip address to scan>
+```
+
+Note: this will scan the Docker's localhost, not your own.
+
+Once done, you will no longer need to re-download the image (except when RustScan updates) and can use RustScan like a normal application.
+
+You will have to run this command every time, so we suggest aliasing it to something memorable.
+
+```bash
+alias rustscan='docker run -it --rm --name rustscan rustscan/rustscan:1.10.0'
+```
+
+Then we can scan:
+
+```bash
+rustscan 192.168.1.0/24 -t 500 -b 1500 -- -A
+```
+
+#### To build your own image:
+
+Download the repo:
+
+```bash
+git clone https://github.com/RustScan/RustScan.git
+```
+
+Ensure you navigate to the download location of the repo:
+
+```bash
+cd /path/to/download/RustScan
+```
+
+Build away!
+
+```bash
+docker build -t <yourimagename> .
+```
+
 ## 🖥️ Debian / Kali
 
 Download the .deb file from the releases page:
