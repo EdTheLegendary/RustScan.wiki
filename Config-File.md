@@ -32,13 +32,15 @@ addresses = ["127.0.0.1", "192.168.0.0/30", "www.google.com"]
 command = ["-A"]
 ports = [80, 443, 8080]
 range = { start = 1, end = 10 }
-quiet = false
+greppable = false
 accessible = true
 scan_order = "Serial"
 batch_size = 1000
 timeout = 1000
+tries = 3
 ulimit = 1000
 ```
+
 If you want to use the top 1000 ports, copy the below file as your config. Then call `rustscan --top` to call the top ports.
 
 ```toml
