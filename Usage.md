@@ -6,7 +6,7 @@ The help menu can be accessed with `rustscan --help`. For a list of "things you 
 
 ## ⚠️ WARNING
 
-This program, by default, scans 5000 ports at a time (5000 per second).
+This program, by default, scans 3000 ports at a time (3000 per second).
 
 This may cause damage to a server, or may make it incredibly obvious you are scanning the server.
 
