@@ -24,6 +24,8 @@ You can do this, but **it's not needed.**
 
 Custom scripts execute after the program has run. You write (or use) a script, and RustScan executes it.
 
+
+
 RustScan supports these languages for scripts:
 
 * Python
@@ -32,6 +34,9 @@ RustScan supports these languages for scripts:
 
 To execute a custom script, we need a `rustscan_scripts.toml` file located at `$HOME/.rustscan_scripts.toml`.
 
+```
+rustscan --scripts custom
+```
 
 This file should look like:
 
@@ -112,4 +117,12 @@ Now everything after this metadata is the code itself.
 The script will receive arguments via `sys.argv` in the format specified in the `call_format` variable.
 
 Now with this data we run the script, doing whatever we please!
+
+# Contributing / Making Scripts
+
+We have a folder of example scripts [here](https://github.com/RustScan/RustScan/tree/master/fixtures/.rustscan_scripts).
+
+If you make a script, **please consider contributing to RustScan**. Right now you can submit a pull request to [this folder](https://github.com/RustScan/RustScan/tree/master/fixtures/.rustscan_scripts) and we'll include your script.
+
+In the future we will have a marketplace of scripts.
 
