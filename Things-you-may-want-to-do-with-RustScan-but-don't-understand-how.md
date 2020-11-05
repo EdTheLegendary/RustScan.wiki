@@ -4,14 +4,14 @@ Here are some things you may want to do with RustScan!
 You can scan multiple IPs using a comma separated list like so:
 
 ```console
-rustscan 127.0.0.1,0.0.0.0
+rustscan -a 127.0.0.1,0.0.0.0
 ```
 
 # Host Scanning
 RustScan can also scan hosts, like so:
 
 ```console
-➜ rustscan www.google.com, 127.0.0.1
+➜ rustscan -a www.google.com, 127.0.0.1
 Open 216.58.210.36:1
 Open 216.58.210.36:80
 Open 216.58.210.36:443
@@ -23,7 +23,7 @@ Open 127.0.0.1:631
 RustScan supports CIDR:
 
 ```console
-➜ rustscan 192.168.0.0/30
+➜ rustscan -a 192.168.0.0/30
 ```
 
 # Hosts file as input
@@ -41,14 +41,14 @@ google.com
 The argument is:
 
 ```
-rustscan 'hosts.txt'
+rustscan -a 'hosts.txt'
 ```
 
 # Individual Port Scanning
 RustScan can scan individual ports, like so:
 
 ```console
-➜ rustscan 127.0.0.1 -p 53
+➜ rustscan -a 127.0.0.1 -p 53
 53
 ```
 
@@ -56,7 +56,7 @@ RustScan can scan individual ports, like so:
 You can input a comma separated list of ports to scan:
 
 ```console
-➜ rustscan 127.0.0.1 -p 53,80,121,65535
+➜ rustscan -a 127.0.0.1 -p 53,80,121,65535
 53
 ```
 
@@ -65,7 +65,7 @@ To scan a range of ports:
 
 To run:
 ```console
-➜ rustscan 127.0.0.1 --range 1-1000    
+➜ rustscan -a 127.0.0.1 --range 1-1000    
 53,631
 ```
 
@@ -75,7 +75,7 @@ RustScan, at the moment, runs Nmap by default.
 You can adjust the arguments like so:
 
 ```console
-rustscan 127.0.0.1 -- -A -sC
+rustscan -a 127.0.0.1 -- -A -sC
 ```
 
 To run:
@@ -87,6 +87,6 @@ nmap -Pn -vvv -p $PORTS -A -sC 127.0.0.1
 If you want to scan ports in a random order (which will help with not setting off firewalls) run RustScan like this:
 
 ```console
-➜ rustscan 127.0.0.1 --range 1-1000 --scan-order "Random"
+➜ rustscan -a 127.0.0.1 --range 1-1000 --scan-order "Random"
 53,631
 ```
