@@ -32,7 +32,7 @@ RustScan supports these languages for scripts:
 
 To execute a custom script, we need a `rustscan_scripts.toml` file located at `$HOME/.rustscan_scripts.toml`.
 
-```
+
 This file should look like:
 
 ```
@@ -64,7 +64,7 @@ Firstly, for reference, this is a basic Python script.
 #trigger_port = "80"
 #call_format = "python3 {{script}} {{ip}} {{port}}"
 
-# Sriptfile parser stops at the first blank line with parsing.
+# Scriptfile parser stops at the first blank line with parsing.
 # This script will run itself as an argument with the system installed python interpreter, only scanning port 80.
 # Unused filed: ports_separator = ","
 
@@ -73,19 +73,43 @@ import sys
 print('Python script ran with arguments', str(sys.argv))
 ```
 
+Note: the metadata of scripts is stored as comments. The first line is always a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)).
+
 ## Tags
 
-Scripts contain
+Tags are categories of scripts. For example, we may have these categories:
+* HTTP
+* SSH
+* Tomcat
 
+And only wish to run scripts that match these categories. Our config file will only execute the scripts with matching categories.
 
-# Getting Started
+## Developer
 
-Firstly, you'll need a `rustscan_scripts.toml` file located at `$HOME/.rustscan_scripts.toml`.
+This tag issues who the developer of the script is.
 
+## Trigger Point
 
+This tag states at what port should the script trigger? For HTTP it would be "80". For HTTP and HTTPS it would be "80, 443"
 
-Scripts are expected to be stored in `$HOME/.rustscan_scripts`. Make the directory!
+## Call Format
 
+RustScan uses a templating library called [text_placeholder](https://crates.io/crates/text_placeholder).
 
+This allows us to enclose variables in `{{variable}}` doubly curly braces. RustScan supports 3 variables:
+* The script name
+* The IP address
+* The port(s)
 
-To use custom scripts, use `--scripts custom`.
+```
+#call_format = "python3 {{script}} {{ip}} {{port}}"
+```
+
+## The Code itself
+
+Now everything after this metadata is the code itself.
+
+The script will receive arguments via `sys.argv` in the format specified in the `call_format` variable.
+
+Now with this data we run the script, doing whatever we please!
+
