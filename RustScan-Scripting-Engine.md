@@ -126,3 +126,17 @@ If you make a script, **please consider contributing to RustScan**. Right now yo
 
 In the future we will have a marketplace of scripts.
 
+## Running Other Tools with RustScan
+
+Any tool installed in the system (like Nmap, GoBuster, etc) can be ran with RustScan.
+
+We do this by default with Nmap. 
+
+To execute another program, create a shell script which calls that program. So to call Nmap, create a shell script with our RustScan Scripting Engine and then for the function:
+
+```
+nmap -vvv -p {{port}} {{ip}}
+```
+
+You can replace this with GoBuster or any program at all. So long as the program is installed and reachable in the environment $PATH.
+
