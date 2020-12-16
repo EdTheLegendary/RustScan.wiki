@@ -108,7 +108,7 @@ rustscan/rustscan:alpine
 rustscan/rustscan:latest
 ```
 
-We strongly recommend using the `alpine` tag, as this is the latest major - stable - release of RustScan. This READMDE uses the `alpine` image by default, however, note that the`latest` image is considered experimental.
+We strongly recommend using the `alpine` tag, as this is the latest major - stable - release of RustScan. This README uses the `alpine` image by default, however, note that the`latest` image is considered experimental.
 
 #### To get started:
 
