@@ -164,6 +164,12 @@ Tap the brew:
 brew install rustscan
 ```
 
+## 📱 Android/termux
+Termux user can install *rustscan* via Package manager (pkg).
+```bash
+pkg install rustscan
+```
+
 ## 🔧 Building it yourself
 
 1. Git clone the repo.
