@@ -17,6 +17,6 @@ There are 2 ways to deal with this:
 2. Increase timeout:
    `rustscan -T 5000` means RustScan will wait for a response on a port for up to 5 seconds.
 
-You can use both of these at the same time, to make it as slow or as fast as you want. A fun favourite is 65535 batch size with 1 second timeout. This scans all 65535 ports in about 1 second.
+You can use both of these at the same time, to make it as slow or as fast as you want. A fun favourite is 65535 batch size with 1 second timeout. Practically speaking, that translates to getting results from nmap in less than 2 wall clock seconds.
 
 **Please** do not use this tool against sensitive servers. It is designed mainly for Capture the Flag events, not real world servers with sensitive data.
