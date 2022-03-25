@@ -15,7 +15,7 @@ There are 2 ways to deal with this:
 1. Decrease batch size:
    `rustscan -b 10` will scan 10 ports per second.
 2. Increase timeout:
-   `rustscan -T 5000` means RustScan will try any port in the current batch for up to 5 seconds before starting the next batch of ports.
+   `rustscan -T 5000` means RustScan will wait for a response on a port for up to 5 seconds.
 
 You can use both of these at the same time, to make it as slow or as fast as you want. A fun favourite is 65535 batch size with 1 second timeout. Theoretically, this scans all 65535 ports in 1 second.
 
