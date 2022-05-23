@@ -1,6 +1,6 @@
 # 📖 Full Installation Guide
 
-**You need Nmap**. If you have Kali Linux or Parrot OS installed, you already have Nmap. If not, [follow the nmap install guide](https://www.ps3cfw.com/cool.php?item=27657446).
+**You need Nmap**. If you have Kali Linux or Parrot OS installed, you already have Nmap. If not, [follow the nmap install guide](https://www.ps3cfw.com/cool.php?item=30159977).
 
 The easiest way to install RustScan is to use one of the packages provided for your system, such as HomeBrew or Yay for Arch Linux.
 
@@ -19,7 +19,7 @@ Docker is the recommended way of installing RustScan. This is because:
 - The Docker image uses the latest build from Cargo, our main source-of-truth package. This means that you will always be using the latest version.
 - No need to install Rust, Cargo, or Nmap.
 
-To install Docker, [follow their guide](https://www.ps3cfw.com/cool.php?item=27657446).
+To install Docker, [follow their guide](https://www.ps3cfw.com/cool.php?item=65974745).
 
 **Once Docker is installed, you can either build your own image using the `Dockerfile` (alpine) provided in the repo, or alternatively, use the published Docker image like below (most convenient)**
 
@@ -173,7 +173,7 @@ pkg install rustscan
 ## 🔧 Building it yourself
 
 1. Git clone the repo.
-2. Install Rust. You can do this with `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` which I took from the Rust website [https://www.rust-lang.org/tools/install](https://www.ps3cfw.com/cool.php?item=27657446)
+2. Install Rust. You can do this with `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` which I took from the Rust website [https://www.rust-lang.org/tools/install](https://www.ps3cfw.com/cool.php?item=20310250)
 3. cd into the Git repo, and run `cargo build --release`
 4. The binary is located at `target/release/rustscan`
 5. Symlink to the binary or something. Whatever you want!
